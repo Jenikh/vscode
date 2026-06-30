@@ -163,7 +163,7 @@ export abstract class AbstractOpenAICompatibleLMProvider<T extends LanguageModel
 			}
 			return modelList;
 		} catch (error) {
-			this._logService.error(error, `Error fetching available OpenRouter models`);
+			this._logService.error(error, `Error fetching available ${this._name} models`);
 			throw error;
 		}
 	}
